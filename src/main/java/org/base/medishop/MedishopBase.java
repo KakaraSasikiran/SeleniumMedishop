@@ -6,6 +6,7 @@ import java.io.IOException;
 import java.util.Properties;
 
 import org.medishop.pages.Login;
+import org.medishop.pages.MedishopFactory;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.edge.EdgeDriver;
@@ -17,7 +18,8 @@ public class MedishopBase {
 	protected Properties properties;
 	public WebDriver driver;
 	protected FileInputStream fileInputStream;
-	protected Login login;
+//	protected Login login;
+	protected MedishopFactory medishopFactory;
 	public Properties getPropertyFilesData(String propertyFileName) {
 		properties = new Properties();
 		try {
@@ -60,7 +62,8 @@ public class MedishopBase {
 		return driver;
 	}
 	public WebDriver commonDrivers(WebDriver driver) {
-		login = new Login(driver);
+//		login = new Login(driver);
+		medishopFactory = new MedishopFactory(driver);
 		return  driver;
 	}
 
