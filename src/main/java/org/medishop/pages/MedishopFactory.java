@@ -7,11 +7,13 @@ public class MedishopFactory extends Common {
 
 	protected LoginDashBoard loginDashBoard;
 	protected Login login;
+	protected Orders orders;
 	
 	public MedishopFactory(WebDriver driver) {
 		this.driver = driver;
 		this.loginDashBoard = new LoginDashBoard(driver);
 		this.login = new Login(driver);
+		this.orders = new Orders(driver);
 	}
 	
 	public LoginDashBoard getLoginDashBoard() {
@@ -21,4 +23,7 @@ public class MedishopFactory extends Common {
 		return login;
 	}
 	
+	public Orders getOrders() {
+		return orders;
+	}
 }

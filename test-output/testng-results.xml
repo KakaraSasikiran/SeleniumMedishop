@@ -1,17 +1,79 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="1" total="2" passed="1" failed="0" skipped="0">
+<testng-results ignored="1" total="2" passed="0" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-11-28T07:27:55 IST" name="Default suite" finished-at="2026-11-28T07:27:55 IST" duration-ms="173">
+  <suite started-at="2026-11-28T09:30:51 IST" name="Default suite" finished-at="2026-11-28T09:30:54 IST" duration-ms="2552">
     <groups>
     </groups>
-    <test started-at="2026-11-28T07:27:55 IST" name="Default test" finished-at="2026-11-28T07:27:55 IST" duration-ms="173">
+    <test started-at="2026-11-28T09:30:51 IST" name="Default test" finished-at="2026-11-28T09:30:54 IST" duration-ms="2552">
       <class name="org.test.medishop.MediShopIndex">
-        <test-method is-config="true" signature="init()[pri:0, instance:org.test.medishop.MediShopIndex@40ef3420]" started-at="2026-11-28T07:27:54 IST" name="init" finished-at="2026-11-28T07:27:55 IST" duration-ms="1195" status="PASS">
+        <test-method is-config="true" signature="init()[pri:0, instance:org.test.medishop.MediShopIndex@40ef3420]" started-at="2026-11-28T09:30:50 IST" name="init" finished-at="2026-11-28T09:30:51 IST" duration-ms="1286" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- init -->
-        <test-method signature="testCaseOne()[pri:0, instance:org.test.medishop.MediShopIndex@40ef3420]" started-at="2026-11-28T07:27:55 IST" name="testCaseOne" finished-at="2026-11-28T07:27:55 IST" duration-ms="147" status="PASS">
+        <test-method signature="testCaseOne()[pri:0, instance:org.test.medishop.MediShopIndex@40ef3420]" started-at="2026-11-28T09:30:51 IST" name="testCaseOne" finished-at="2026-11-28T09:30:54 IST" duration-ms="2524" status="FAIL">
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element is not clickable at point (401, 836)
+  (Session info: MicrosoftEdge=158.0.4370.45)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '27'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [373ffebe9b8c603d04cf847a64c3d58d, clickElement {id=f.BCEEE0B9917B05A7E1BDCE56B554B236.d.F8B11EB506F4ACD469DA1C579A6CD979.e.78}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.45, fedcm:accounts: true, goog:processID: 13808, ms:edgeOptions: {debuggerAddress: localhost:64483}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: C:\Users\SASIKI~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64483/devtoo..., se:cdpVersion: 158.0.4370.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (373ffebe9b8c603d04cf847a64c3d58d)] -> css selector: h3[class='product-name'] a]
+Session ID: 373ffebe9b8c603d04cf847a64c3d58d]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element is not clickable at point (401, 836)
+  (Session info: MicrosoftEdge=158.0.4370.45)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '27'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [373ffebe9b8c603d04cf847a64c3d58d, clickElement {id=f.BCEEE0B9917B05A7E1BDCE56B554B236.d.F8B11EB506F4ACD469DA1C579A6CD979.e.78}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.45, fedcm:accounts: true, goog:processID: 13808, ms:edgeOptions: {debuggerAddress: localhost:64483}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: C:\Users\SASIKI~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64483/devtoo..., se:cdpVersion: 158.0.4370.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (373ffebe9b8c603d04cf847a64c3d58d)] -> css selector: h3[class='product-name'] a]
+Session ID: 373ffebe9b8c603d04cf847a64c3d58d
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+at org.medishop.pages.Orders.add_to_cart(Orders.java:28)
+at org.test.medishop.MediShopIndex.testCaseOne(MediShopIndex.java:21)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:583)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCaseOne -->
